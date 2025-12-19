@@ -1,5 +1,4 @@
-const API_URL = 'api.php';
-// Load danh sách chi tiêu khi trang load
+const API_URL = 'backend/api.php';// Load danh sách chi tiêu khi trang load
 document.addEventListener('DOMContentLoaded', () => {
     loadExpenses();
 });

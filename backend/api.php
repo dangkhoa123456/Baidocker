@@ -11,9 +11,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
 }
 
 // ===== Database Connection =====
-$dbHost = 'sql305.infinityfree.com';
-$dbUser = 'if0_40716381';
-$dbPassword = 'nUVlKTdIjtfVmGh';
+$dbHost = 'db';
+$dbUser = 'root';
+$dbPassword = 'rootpassword';
 $dbName = 'if0_40716381_contact';
 
 try {
